@@ -43,5 +43,4 @@ def traverse_dict_with_path(dictionary, path=""):
         else:
             print(new_path, value)
 
-
 traverse_dict_with_path(employees)
