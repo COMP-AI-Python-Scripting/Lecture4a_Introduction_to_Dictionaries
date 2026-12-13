@@ -32,7 +32,6 @@ employees = {
     },
 }
 
-
 def traverse_dict_with_path(dictionary, path=""):
     for key, value in dictionary.items():
         new_path = path + "/" + key if path else key
